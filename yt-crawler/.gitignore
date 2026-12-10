@@ -1,0 +1,17 @@
+# Build artifacts
+/yt-crawler
+/yt-crawler.exe
+*.exe
+*.test
+*.out
+
+# Default crawl outputs
+/out/
+*.jsonl
+*.csv
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

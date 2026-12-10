@@ -11,3 +11,6 @@ Research repository for public YouTube data collection, indexing, and analysis s
    ```
 2. Keep credentials, proxy lists, cookies, and API keys in local `.env` or ignored files (never commit them).
 3. Push your code to a branch or directly to `main`.
+## Tools
+
+- [yt-crawler/](yt-crawler/README.md) — Zero-dependency Go CLI for breadth-first YouTube video and channel discovery via YouTube's public InnerTube endpoints, outputting deduplicated JSONL and CSV files.
