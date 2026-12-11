@@ -1,0 +1,15 @@
+# Copy this file to proxies.txt (gitignored) and add one proxy per line.
+# Blank lines and lines starting with '#' are ignored.
+#
+# Supported formats:
+#   http://username:password@host:port
+#   https://username:password@host:port
+#   socks5://username:password@host:port
+#   host:port:username:password
+#   host:port
+#
+# Example entries (RFC 5737 documentation addresses - replace with your own):
+# http://user:pass@192.0.2.10:8001
+# socks5://user:pass@192.0.2.11:1080
+# 198.51.100.20:8002:user:pass
+# 203.0.113.30:8003

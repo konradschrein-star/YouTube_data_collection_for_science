@@ -6,9 +6,18 @@
 *credentials*
 *cookies*
 *proxies*.txt
+!proxies.example.txt
 *proxies*.json
 *.pem
 *.key
+
+# Go binaries and test outputs
+/yt-engine
+/yt-engine.exe
+bin/
+*.exe
+*.out
+*.test
 
 # Python
 __pycache__/
@@ -31,13 +40,17 @@ npm-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-# Data, databases, outputs, logs
+# Data, databases, dumps, backups, outputs, logs
 *.db
 *.sqlite
 *.sqlite3
+*.dump
+*.sql.gz
 *.parquet
 *.jsonl
 *.csv
+*.bak
+*.bak*
 data/
 output/
 logs/
